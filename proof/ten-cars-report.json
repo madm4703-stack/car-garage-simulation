@@ -1,0 +1,116 @@
+{
+  "cars_admitted": 10,
+  "bays_filled": 10,
+  "simulation_seconds": 105.1,
+  "frames_checked": 6304,
+  "smallest_gap_between_two_cars_m": 0.3,
+  "smallest_gap_at_s": 27.6,
+  "safety_margin_m": 0.3,
+  "frames_where_any_two_cars_were_closer_than_the_margin": 0,
+  "frames_with_a_car_under_a_closed_arm": 0,
+  "cars_under_a_closed_arm": [],
+  "seconds_inside_per_car": {
+    "1": 7.1,
+    "2": 8.1,
+    "3": 9.0,
+    "4": 9.9,
+    "5": 10.9,
+    "6": 8.8,
+    "7": 9.7,
+    "8": 10.7,
+    "9": 11.6,
+    "10": 12.5
+  },
+  "spots": [
+    {
+      "spot": 1,
+      "bay_x": -6.9,
+      "bay_z": -7.5,
+      "car_x": -6.78,
+      "car_z": -7.49,
+      "heading_deg": 268.9,
+      "state": "parked"
+    },
+    {
+      "spot": 2,
+      "bay_x": -6.9,
+      "bay_z": -10.2,
+      "car_x": -6.79,
+      "car_z": -10.19,
+      "heading_deg": 268.9,
+      "state": "parked"
+    },
+    {
+      "spot": 3,
+      "bay_x": -6.9,
+      "bay_z": -12.9,
+      "car_x": -6.79,
+      "car_z": -12.89,
+      "heading_deg": 268.9,
+      "state": "parked"
+    },
+    {
+      "spot": 4,
+      "bay_x": -6.9,
+      "bay_z": -15.6,
+      "car_x": -6.78,
+      "car_z": -15.59,
+      "heading_deg": 268.9,
+      "state": "parked"
+    },
+    {
+      "spot": 5,
+      "bay_x": -6.9,
+      "bay_z": -18.3,
+      "car_x": -6.78,
+      "car_z": -18.29,
+      "heading_deg": 268.9,
+      "state": "parked"
+    },
+    {
+      "spot": 6,
+      "bay_x": 6.9,
+      "bay_z": -7.5,
+      "car_x": 6.78,
+      "car_z": -7.5,
+      "heading_deg": 90.0,
+      "state": "parked"
+    },
+    {
+      "spot": 7,
+      "bay_x": 6.9,
+      "bay_z": -10.2,
+      "car_x": 6.78,
+      "car_z": -10.2,
+      "heading_deg": 90.0,
+      "state": "parked"
+    },
+    {
+      "spot": 8,
+      "bay_x": 6.9,
+      "bay_z": -12.9,
+      "car_x": 6.78,
+      "car_z": -12.9,
+      "heading_deg": 90.0,
+      "state": "parked"
+    },
+    {
+      "spot": 9,
+      "bay_x": 6.9,
+      "bay_z": -15.6,
+      "car_x": 6.78,
+      "car_z": -15.6,
+      "heading_deg": 90.0,
+      "state": "parked"
+    },
+    {
+      "spot": 10,
+      "bay_x": 6.9,
+      "bay_z": -18.3,
+      "car_x": 6.78,
+      "car_z": -18.3,
+      "heading_deg": 90.0,
+      "state": "parked"
+    }
+  ]
+}
